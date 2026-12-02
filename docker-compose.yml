@@ -1,6 +1,6 @@
 services:
   browser:
-    image: lscr.io/linuxserver/chromium:latest
+    image: lscr.io/linuxserver/chromium
     container_name: dev-browser
     environment:
       PUID: 1000
