@@ -8,6 +8,8 @@ services:
       TZ: Europe/Paris
       CUSTOM_USER: ${NOVNC_USER}
       PASSWORD: ${NOVNC_PASSWORD}
+      DOCKER_MODS: linuxserver/mods:universal-package-install
+      INSTALL_PACKAGES: "nginx|netcat-openbsd"
       TITLE: Dev Browser
       RESTART_APP: "true"
       CHROME_CLI: >-
